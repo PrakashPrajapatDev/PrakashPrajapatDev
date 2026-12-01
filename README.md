@@ -4,16 +4,18 @@
 
 <!-- ========================= -->
 
-<img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="13%">
+<img align="left" src="https://i.ibb.co/sy0fkmK/sakura-flower.gif" width="8%">
 
-<img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="13%">
+<img align="right" src="https://i.ibb.co/sy0fkmK/sakura-flower.gif" width="8%">
 
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Grey+Qo&size=50&pause=1000&width=700&color=EBA60E&center=true&vCenter=true&height=70&lines=Hii+There%2C+I'm+PRAKASH+PRAJAPAT+😊" alt="Typing SVG" />
 
-# ✨ Hi there! 👋 I'm a B.Tech CSE (AI) student ✨
-# KAMDHENU NAGAUR
+# 💫💻 Hi there! 👋 I'm a B.Tech CSE (AI) student 💫💻
+
+# KAMDHENU NAGAUTR
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=26&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=900&lines=⚡+WELCOME+TO+MY+CYBER+WORLD+⚡;💻+FUTURE+SOFTWARE+ENGINEER;🌐+WEB+DEVELOPER+IN+PROGRESS;🐍+PYTHON+LEARNER;🚀+BUILDING+THE+FUTURE+WITH+CODE" />
 
 <br><br>
@@ -30,7 +32,6 @@
 ![Snake Animation](https://raw.githubusercontent.com/prakashprajapat2008/prakashprajapat2008/output/github-contribution-grid-snake.svg)
 
 </div>
-
 
 
 # 💫 ABOUT ME
