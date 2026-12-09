@@ -12,13 +12,17 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Grey+Qo&size=50&pause=1000&width=700&color=EBA60E&center=true&vCenter=true&height=70&lines=Hii+There%2C+I'm+PRAKASH+PRAJAPAT+😊" alt="Typing SVG" />
 
+
 # 💫💻 Hi there! 👋 I'm a B.Tech CSE (AI) student 💫💻
 
-# KAMDHENU NAGAUR
+# KAMDHENU NAGAUR 
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=26&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=900&lines=⚡+WELCOME+TO+MY+CYBER+WORLD+⚡;💻+FUTURE+SOFTWARE+ENGINEER;🌐+WEB+DEVELOPER+IN+PROGRESS;🐍+PYTHON+LEARNER;🚀+BUILDING+THE+FUTURE+WITH+CODE" />
 
-<br><br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=PRAKASH%20PRAJAPAT&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%20%7C%20Innovate&descAlignY=65" width="100%" />
+</p>
+
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=prakashprajapat2008&label=PROFILE+VISITORS&color=FFD700&style=for-the-badge" />
 
@@ -26,7 +30,15 @@
 
 <br clear="both">
 
+
+
+<!-- <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=PRAKASH%20PRAJAPAT&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%30%7C%20Innovate&descAlignY=65" width="100%" />
+</p> -->
+
+
 ---
+
 <div align="center">
 
 ![Snake Animation](https://raw.githubusercontent.com/prakashprajapat2008/prakashprajapat2008/output/github-contribution-grid-snake.svg)
@@ -225,8 +237,13 @@
 
 </div>
 
+
+ 
 <!-- ========================= -->
 
 <!-- ⚡ END OF PROFILE README ⚡ -->
 
-<!-- ========================= -->
+<!-- ========================= 
+
+
+
